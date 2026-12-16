@@ -86,8 +86,8 @@ py -m unittest -v
 
 ## Репозиторий
 
-Приватный репозиторий: https://github.com/Archiidemon/settings-backup
-Для работы на другом компьютере войдите в GitHub и клонируйте проект:
+Публичный репозиторий: https://github.com/Archiidemon/settings-backup
+Для работы на другом компьютере клонируйте проект:
 
 ```powershell
 git clone https://github.com/Archiidemon/settings-backup.git
